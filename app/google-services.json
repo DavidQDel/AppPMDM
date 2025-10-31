@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243063263427",
+    "project_id": "apppmdm-74d59",
+    "storage_bucket": "apppmdm-74d59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243063263427:android:46218ca0e6887e6d095276",
+        "android_client_info": {
+          "package_name": "com.davidquesada.apppmdm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDveLsH-VRojbv_vnLQDMWBktA0ngv2zS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

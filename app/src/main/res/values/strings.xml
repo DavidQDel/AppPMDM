@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AppPMDM</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="register">Registrarse</string>
+    <string name="forgot_password">Olvidé mi contraseña</string>
+</resources>
