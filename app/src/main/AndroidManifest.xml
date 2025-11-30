@@ -26,6 +26,9 @@
 
         <activity android:name=".presentation.auth.RegisterActivity" />
         <activity android:name=".presentation.auth.ResetPasswordActivity" />
+        <activity
+            android:name=".presentation.main.MainActivity"
+            android:exported="false" />
 
     </application>
 

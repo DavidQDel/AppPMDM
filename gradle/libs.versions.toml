@@ -2,8 +2,9 @@
 constraintlayout = "2.1.4"
 lifecycle-viewmodel = "2.6.1"
 lifecycle-livedata = "2.6.1"
-navigation-fragment = "2.6.0"
-navigation-ui = "2.6.0"
+navigation-fragment = "2.7.5"
+navigation-ui = "2.7.5"
+drawerlayout = "1.2.0"
 firebase-bom = "32.1.0"
 coroutines-android = "1.7.1"
 agp = "8.13.0"
@@ -14,6 +15,7 @@ junitVersion = "1.1.5"
 espressoCore = "3.5.1"
 appcompat = "1.6.1"
 material = "1.10.0"
+
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -30,6 +32,7 @@ navigation-ui-ktx = { module = "androidx.navigation:navigation-ui-ktx", version.
 firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebase-bom" }
 firebase-auth-ktx = { module = "com.google.firebase:firebase-auth-ktx" }
 coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines-android" }
+drawerlayout = { module = "androidx.drawerlayout:drawerlayout", version.ref = "drawerlayout" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
